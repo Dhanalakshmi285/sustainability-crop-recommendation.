@@ -1,0 +1,7 @@
+name,soil_types,rain_min,rain_max,temp_min,temp_max,water_need_lph_season,season
+Rice,clay|silt,800,2000,20,32,8000,kharif
+Wheat,loamy|silt,300,900,10,25,4000,rabi
+Maize,loamy|sandy,500,1200,18,30,5000,kharif;rabi
+Millet,sandy|loamy,200,600,20,35,2000,kharif;rabi;zaid
+Pulses,loamy|sandy|silt,400,1000,18,30,3000,kharif;rabi
+Groundnut,sandy|loamy,500,1200,20,30,3500,kharif;rabi
